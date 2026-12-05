@@ -1,0 +1,503 @@
+/* =========================================================
+   Swat Valley Theme Colours:
+   1. Deep Pine Forest Green: #1b4332
+   2. Glacial Swat River Teal: #2d6a4f
+   3. Warm Alpine Mist Ivory: #f4f7f5
+   ========================================================= */
+
+/* 1. Universal selector reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Body typography and background */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px; /* px unit: base root font size */
+  line-height: 1.65;
+  background-color: #f4f7f5;
+  color: #1f2933;
+}
+
+/* 3. Grouped heading selector + individual sizes + letter-spacing */
+h1, h2, h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #1b4332;
+  margin-bottom: 0.6rem;
+}
+
+h1 {
+  font-size: 2rem; /* rem unit: scales relative to root html font size */
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 1.5rem;
+  border-bottom: 2px solid #d8e2dc;
+  padding-bottom: 0.35rem;
+  margin-top: 1.2rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin-bottom: 1em; /* em unit: proportional to current element font size */
+}
+
+/* 10. Centered page container */
+.container {
+  max-width: 1140px;
+  width: 92%; /* % unit: fluid width on smaller viewports */
+  margin: 0 auto;
+}
+
+/* Header & Navigation */
+header {
+  background-color: #1b4332;
+  color: #ffffff;
+  padding: 1rem 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 4. ID Selector for site title */
+#site-title {
+  color: #ffffff;
+  margin-bottom: 0;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+}
+
+/* 6. Descendant selector #1 */
+header nav a {
+  color: #e8f5e9;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  transition: background-color 0.25s ease;
+}
+
+/* 7. Pseudo-class: a:hover */
+a:hover,
+header nav a.active {
+  background-color: #2d6a4f;
+  color: #ffffff;
+}
+
+/* Hero Section */
+.hero {
+  margin: 1.75rem 0;
+  text-align: center;
+}
+
+.hero figure {
+  background-color: #ffffff;
+  padding: 0.75rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(27, 67, 50, 0.12);
+}
+
+/* 13. Responsive images + rounded corners */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+#hero-img {
+  width: 100%;
+  max-height: 440px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #52606d;
+  margin-top: 0.6rem;
+  font-style: italic;
+}
+
+/* 10. Flex container with gap: main wider than aside */
+.layout-wrapper {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  margin: 1.5rem 0 2.5rem;
+}
+
+main {
+  flex: 3;
+  background-color: #ffffff;
+  padding: 1.75rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+aside {
+  flex: 1;
+  background-color: #e9f2ed;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #c7dcd0;
+}
+
+/* 5. .card class for attraction articles */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background-color: #f9fbfa;
+  padding: 1rem;
+  border: 1px solid #d5e2db;
+  border-radius: 10px;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 4px 10px rgba(27, 67, 50, 0.08);
+}
+
+.card img {
+  border-radius: 6px;
+  height: 150px;
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+/* 6. Descendant selector #2 */
+aside dt {
+  font-weight: 700;
+  color: #1b4332;
+  margin-top: 0.75rem;
+}
+
+aside dd {
+  margin-left: 0;
+  color: #334e68;
+  font-size: 0.95rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px dashed #bfd4c8;
+}
+
+.aside-box {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.ext-link {
+  display: inline-block;
+  margin-top: 0.4rem;
+  color: #1b4332;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+}
+
+/* Lists & FAQ Details */
+.tips-list {
+  margin: 1rem 0 1.5rem 1.5rem;
+}
+
+.tips-list li {
+  margin-bottom: 0.5rem;
+}
+
+.tips-list ul {
+  margin: 0.4rem 0 0.5rem 1.5rem;
+  list-style-type: disc;
+}
+
+details {
+  background-color: #f4f7f5;
+  border: 1px solid #d5e2db;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+summary {
+  font-weight: 700;
+  color: #1b4332;
+  cursor: pointer;
+}
+
+details p {
+  margin-top: 0.6rem;
+  margin-bottom: 0;
+}
+
+/* 8. Table Design */
+.table-wrap {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+caption {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #1b4332;
+  padding: 0.6rem;
+  text-align: left;
+  background-color: #e9f2ed;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+th, td {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  text-align: left;
+}
+
+thead th {
+  background-color: #1b4332;
+  color: #ffffff;
+}
+
+tbody th {
+  background-color: #eef5f1;
+  color: #1b4332;
+}
+
+/* 7. Pseudo-class: striped table rows */
+tbody tr:nth-child(even) {
+  background-color: #f8faf9;
+}
+
+tfoot td {
+  background-color: #d8e8df;
+  color: #1b4332;
+}
+
+.notice-row {
+  background-color: #fff8e6;
+  color: #7c4a03;
+  font-style: italic;
+  text-align: center;
+}
+
+.table-icon {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+/* 9. Form Design */
+.trip-form fieldset {
+  border: 1px solid #bfd4c8;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  background-color: #fafcfb;
+}
+
+.trip-form legend {
+  font-weight: 700;
+  color: #1b4332;
+  padding: 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group > label,
+.group-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: #1f2933;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="range"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #b8c7be;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: #ffffff;
+}
+
+/* 7. Pseudo-class: input:focus */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2d6a4f;
+  box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.2);
+}
+
+.inline-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-top: 0.3rem;
+}
+
+.inline-options label,
+.checkbox-agree label {
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+button {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+button[type="submit"] {
+  background-color: #1b4332;
+  color: #ffffff;
+}
+
+button[type="submit"]:hover {
+  background-color: #2d6a4f;
+}
+
+button[type="reset"] {
+  background-color: #d8e2dc;
+  color: #1f2933;
+}
+
+button[type="reset"]:hover {
+  background-color: #bccbc2;
+}
+
+/* Footer */
+footer {
+  background-color: #1b4332;
+  color: #e8f5e9;
+  padding: 1.5rem 0;
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+footer a {
+  color: #b7e4c7;
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
+}
+
+address {
+  font-style: normal;
+  margin-bottom: 0.4rem;
+}
+
+.credits {
+  font-size: 0.85rem;
+  color: #cfe5d8;
+}
+
+/* 14. Responsive Media Query for screens up to 700px */
+@media (max-width: 700px) {
+  .header-inner {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    width: 100%;
+  }
+
+  header nav a {
+    display: block;
+    text-align: center;
+  }
+
+  .layout-wrapper {
+    flex-direction: column;
+  }
+
+  main,
+  aside {
+    width: 100%;
+  }
+}
+header h1 {
+  color: #ffd166; /* Element selector (0,0,2) - overridden */
+}
+
+.header-inner h1 {
+  color: #06d6a0; /* Class + element selector (0,1,1) - overridden */
+}
+
+#site-title {
+  color: #ffffff; /* ID selector (1,0,0) - WINS */
+}
+/* =========================================================
+   SPECIFICITY PROOF (Requirement #15)
+   Three conflicting colour rules targeting the same element:
+   <h1 id="website-title" class="banner-heading">
+   ========================================================= */
+  /* 
+   EXPLANATION OF WHICH COLOUR WINS AND WHY:
+   The white colour (#ffffff) from #website-title wins.
+   In CSS, specificity is calculated by selector weight rather than line order:
+   - Element selector (h1) has the lowest weight: 0,0,1
+   - Class selector (.banner-heading) beats element selectors: 0,1,0
+   - ID selector (#website-title) has the highest weight: 1,0,0
+   Because an ID selector outweighs both class and element selectors, #ffffff is applied.
+*/
+/*h1 {
+  color: #ffd166; /* Element selector -> Specificity: (0, 0, 1) 
+}
+
+.banner-heading {
+  color: #a8dadc; /* Class selector   -> Specificity: (0, 1, 0) 
+}
+
+#website-title {
+  color: #ffffff; /* ID selector      -> Specificity: (1, 0, 0) 
+}*/

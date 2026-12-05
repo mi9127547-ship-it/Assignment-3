@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner | Swat Valley Travel Guide</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header>
+    <div class="container header-inner">
+      <h1 id="site-title">Explore Pakistan</h1>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="visit.html">Visitor Info</a></li>
+          <li><a href="plan.html" class="active">Trip Planner</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="layout-wrapper">
+      <main>
+        <section>
+          <h2>Plan Your Swat Valley Trip</h2>
+          <p>
+            Fill out the form below to customize your Swat itinerary. Our local travel coordinators will review your preferred dates, group size, and activities to prepare a tailored travel estimate.
+          </p>
+
+          <!-- Test with method="get" first for your report, then keep method="post" -->
+          <form action="#" method="post" class="trip-form">
+
+            <fieldset>
+              <legend>Traveller Details</legend>
+
+              <div class="form-group">
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" placeholder="e.g., Ayesha Khan" required autofocus>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="ayesha@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="mobile">Mobile Number (11 digits starting with 03) *</label>
+                <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="Enter an 11-digit Pakistani mobile number starting with 03 (e.g., 03001234567)" placeholder="03001234567" required>
+              </div>
+
+              <div class="form-group">
+                <label for="departure-city">Departure City</label>
+                <input type="text" id="departure-city" name="departure_city" list="pak-cities" placeholder="Choose or type your city">
+                <datalist id="pak-cities">
+                  <option value="Islamabad">
+                  <option value="Rawalpindi">
+                  <option value="Lahore">
+                  <option value="Peshawar">
+                  <option value="Karachi">
+                  <option value="Faisalabad">
+                </datalist>
+              </div>
+
+              <div class="form-group">
+                <label for="travellers">Number of Travellers (1–12)</label>
+                <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Trip Preferences</legend>
+
+              <div class="form-group">
+                <label for="arrival-date">Arrival Date *</label>
+                <input type="date" id="arrival-date" name="arrival_date" min="2026-12-05" required>
+              </div>
+
+              <div class="form-group">
+                <label for="arrival-time">Preferred Arrival Time</label>
+                <input type="time" id="arrival-time" name="arrival_time">
+              </div>
+
+              <div class="form-group">
+                <span class="group-label">Trip Type</span>
+                <div class="inline-options">
+                  <label for="type-solo">
+                    <input type="radio" id="type-solo" name="trip_type" value="solo" checked> Solo
+                  </label>
+                  <label for="type-family">
+                    <input type="radio" id="type-family" name="trip_type" value="family"> Family
+                  </label>
+                  <label for="type-friends">
+                    <input type="radio" id="type-friends" name="trip_type" value="friends"> Friends
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="transport">Preferred Transport</label>
+                <select id="transport" name="transport">
+                  <optgroup label="By road">
+                    <option value="private-car" selected>Private Car (Sedan / SUV)</option>
+                    <option value="luxury-bus">Intercity Luxury Bus (Daewoo / Faisal Movers)</option>
+                    <option value="hiace-van">Chartered Hiace Coaster</option>
+                  </optgroup>
+                  <optgroup label="By air or rail">
+                    <option value="flight-isb">Flight to Islamabad + Road Transfer</option>
+                    <option value="train-rwp">Green Line Train to Rawalpindi + Road Transfer</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <span class="group-label">Planned Activities</span>
+                <div class="inline-options">
+                  <label for="act-photo">
+                    <input type="checkbox" id="act-photo" name="activities" value="photography"> Photography
+                  </label>
+                  <label for="act-hiking">
+                    <input type="checkbox" id="act-hiking" name="activities" value="hiking"> Alpine Hiking
+                  </label>
+                  <label for="act-food">
+                    <input type="checkbox" id="act-food" name="activities" value="food_tour"> Trout &amp; Food Tour
+                  </label>
+                  <label for="act-history">
+                    <input type="checkbox" id="act-history" name="activities" value="history_walk"> Gandhara History Walk
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="budget">Estimated Budget Per Person (5,000 – 100,000 PKR)</label>
+                <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000">
+              </div>
+
+              <div class="form-group">
+                <label for="requests">Special Requests (Max 250 characters)</label>
+                <textarea id="requests" name="special_requests" rows="4" cols="40" maxlength="250" placeholder="Mention dietary preferences, hotel views, or 4x4 jeep needs..."></textarea>
+              </div>
+
+              <div class="form-group checkbox-agree">
+                <label for="agree">
+                  <input type="checkbox" id="agree" name="agree" value="yes" required> I agree to be contacted regarding my trip plan. *
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button type="submit">Send Plan</button>
+              <button type="reset">Clear</button>
+            </div>
+
+          </form>
+        </section>
+      </main>
+
+      <aside>
+        <h2>Why Book With Us?</h2>
+        <dl>
+          <dt>Verified Local Guides</dt>
+          <dd>Experienced drivers familiar with Kalam &amp; Malam Jabba routes</dd>
+
+          <dt>Flexible Packages</dt>
+          <dd>Custom plans starting from PKR 15,000 per person</dd>
+
+          <dt>24/7 Support</dt>
+          <dd>On-ground assistance in Mingora and Bahrain</dd>
+
+          <dt>No Hidden Fees</dt>
+          <dd>Transparent breakdown of fuel, tolls, and stays</dd>
+
+          <dt>Response Time</dt>
+          <dd>Itinerary sent within 24 hours</dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <address>
+        Explore Pakistan Travel Desk &bull; Email: <a href="mailto:info@explorepakistan-swat.pk">info@explorepakistan-swat.pk</a>
+      </address>
+      <p class="credits">Image Credits: Swat Valley photography sourced via Google &amp; Pixabay.</p>
+      <p>&copy; <time datetime="2026">2026</time> Explore Pakistan. All rights reserved. | <a href="#top">Back to top &uarr;</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
